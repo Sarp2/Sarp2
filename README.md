@@ -1,10 +1,11 @@
-# Hello, I'm Sarp
-
-I'm a full-stack engineer. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Hello, I'm Sarp. Full-stack engineer building tools for coding agents." width="100%">
+</picture>
 
 Looking for an internship, or a small team where I can own real work.
 
-sarppehlivan35@gmail.com
+[Email me](mailto:sarppehlivan35@gmail.com) · [Miko](https://www.miko-code.tech) · [Confable](https://confable.dev)
 
 ## Work
 
@@ -31,8 +32,6 @@ Django, Next.js, Postgres
 
 ## Tech stack
 
-- **Languages:** TypeScript, Python, Rust
-- **Frontend:** React, Next.js, Tailwind
-- **Backend:** Django, Bun, Postgres, DynamoDB
-- **Infra:** AWS CDK, ECS, SQS, GitHub Actions
-- **AI:** Claude Agent SDK, Anthropic and OpenAI APIs, LangSmith
+<img src="https://skillicons.dev/icons?i=ts,py,rust,react,nextjs,tailwind,django,bun,postgres,dynamodb,aws,githubactions&perline=12" alt="TypeScript, Python, Rust, React, Next.js, Tailwind, Django, Bun, Postgres, DynamoDB, AWS, GitHub Actions">
+
+Also Claude Agent SDK, Anthropic and OpenAI APIs, LangSmith, AWS CDK.
