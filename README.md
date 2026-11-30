@@ -6,7 +6,7 @@ sarppehlivan35@gmail.com
 
 ## About me
 
-I'm a second-year software engineering student at Amsterdam Tech. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
+I'm a second-year software engineering student. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
 
 What I use:
 
@@ -18,7 +18,7 @@ What I use:
 
 ## Work
 
-**[Artecks](https://artecks.com)**, Software Engineer (part-time), July to September 2026. A store, chess and games platform. 15 merged PRs, private repos.
+**[Artecks](https://artecks.com)**, Software Engineer, July to September 2026. A store, chess and games platform. 15 merged PRs, private repos.
 
 - Put server-side checks around the store's AI agent. It can't change a price without fresh supplier research, and it can't create a discount without staff approval.
 - Built the owner, admin and seller dashboards and their APIs, plus seller orders and shipment tracking.
