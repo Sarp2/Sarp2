@@ -1,15 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Hello, I'm Sarp. Full-stack engineer building tools for coding agents." width="100%">
-</picture>
+# Hello, I'm Sarp
 
 Looking for an internship, or a small team where I can own real work.
 
-[Email me](mailto:sarppehlivan35@gmail.com) · [Miko](https://www.miko-code.tech) · [Confable](https://confable.dev)
+sarppehlivan35@gmail.com
+
+## About me
+
+I'm a second-year software engineering student at Amsterdam Tech. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
+
+What I use:
+
+- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
+- **Frontend:** React, Next.js, Vite
+- **Backend:** Django REST Framework, Node.js, Bun
+- **Data and infra:** PostgreSQL, MongoDB, DynamoDB, AWS, Docker
+- **Testing and CI:** pytest, Vitest, Playwright, GitHub Actions
 
 ## Work
 
-**[Artecks](https://artecks.com)**, July to September 2026. A store, chess and games platform. 15 merged PRs, private repos.
+**[Artecks](https://artecks.com)**, Software Engineer (part-time), July to September 2026. A store, chess and games platform. 15 merged PRs, private repos.
 
 - Put server-side checks around the store's AI agent. It can't change a price without fresh supplier research, and it can't create a discount without staff approval.
 - Built the owner, admin and seller dashboards and their APIs, plus seller orders and shipment tracking.
@@ -29,9 +38,3 @@ Django, Next.js, Postgres
 ## Open source
 
 [Rozo](https://github.com/RozoAI/rozo-intents-contracts/pull/18): added CI for their Stellar contracts, which had tests but nothing running them.
-
-## Tech stack
-
-<img src="https://skillicons.dev/icons?i=ts,py,rust,react,nextjs,tailwind,django,bun,postgres,dynamodb,aws,githubactions&perline=12" alt="TypeScript, Python, Rust, React, Next.js, Tailwind, Django, Bun, Postgres, DynamoDB, AWS, GitHub Actions">
-
-Also Claude Agent SDK, Anthropic and OpenAI APIs, LangSmith, AWS CDK.
