@@ -1,20 +1,8 @@
 # Hello, I'm Sarp
 
-Looking for an internship, or a small team where I can own real work.
+Looking for an internship at a small team where I can own real work.
 
 sarppehlivan35@gmail.com
-
-## About me
-
-I'm a second-year software engineering student. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
-
-What I use:
-
-- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
-- **Frontend:** React, Next.js, Vite
-- **Backend:** Django REST Framework, Node.js, Bun
-- **Data and infra:** PostgreSQL, MongoDB, DynamoDB, AWS, Docker
-- **Testing and CI:** pytest, Vitest, Playwright, GitHub Actions
 
 ## Work
 
@@ -29,7 +17,7 @@ Django, Next.js, Postgres
 
 ## Projects
 
-**[Miko](https://github.com/Sarp2/miko)**: a local web app for running Claude Code and Codex in separate git worktrees, with chat, diffs, terminals and PR status. On npm as [`miko-code`](https://www.npmjs.com/package/miko-code). TypeScript, Bun, React.
+**[Miko](https://github.com/Sarp2/miko)**: a local web app for running Claude Code and Codex in separate git worktrees, with chat, diffs, terminals and PR status. On npm as [`miko-code`](https://www.npmjs.com/package/miko-code), 2,000+ downloads. TypeScript, Bun, React.
 
 **[Internal AI Gateway](https://github.com/Sarp2/internal-ai-gateway)**: a Rust proxy for the Anthropic and OpenAI APIs with API keys, rate limits and token budgets. Integration tests run against a real AWS stack with mock providers. Rust, AWS CDK, DynamoDB, SQS.
 
@@ -37,4 +25,16 @@ Django, Next.js, Postgres
 
 ## Open source
 
-[Rozo](https://github.com/RozoAI/rozo-intents-contracts/pull/18): added CI for their Stellar contracts, which had tests but nothing running them.
+[Rozo](https://github.com/RozoAI/rozo-intents-contracts/pull/18) (merged): added CI for their Stellar contracts, which had tests but nothing running them.
+
+## About me
+
+I'm a second-year software engineering student. I build tools for coding agents, and backend code that checks what AI agents are allowed to do.
+
+What I use:
+
+- **Languages:** TypeScript, JavaScript, Python, Rust, SQL
+- **Frontend:** React, Next.js, Vite
+- **Backend:** Django REST Framework, Node.js, Bun
+- **Data and infra:** PostgreSQL, MongoDB, DynamoDB, AWS, Docker
+- **Testing and CI:** pytest, Vitest, Playwright, GitHub Actions
