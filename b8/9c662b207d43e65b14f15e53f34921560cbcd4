@@ -1,0 +1,23 @@
+README.md
+  s_61ad7b378de8ff::t_f943ff2731c41b 1-4,8,35-37
+assets/banner-dark.svg
+  s_61ad7b378de8ff::t_149dceba89ab5c 1-8
+assets/banner-light.svg
+  s_61ad7b378de8ff::t_73ad514d76f600 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b89c662b207d43e65b14f15e53f34921560cbcd4",
+  "prompts": {},
+  "sessions": {
+    "s_61ad7b378de8ff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7369da5a-ef45-4077-a7e4-6d99e706898a",
+        "model": "unknown"
+      },
+      "human_author": "Sarp <sarppehlivan444@gmail.com>"
+    }
+  }
+}
