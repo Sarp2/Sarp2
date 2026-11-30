@@ -29,7 +29,7 @@ Django, Next.js, Postgres
 
 ## Projects
 
-**[Miko](https://github.com/Sarp2/miko)**: a local web app for running Claude Code and Codex in separate git worktrees, with chat, diffs, terminals and PR status. On npm as [`miko-code`](https://www.npmjs.com/package/miko-code). Parts of the server started as a port of [Kanna](https://github.com/jakemor/kanna). TypeScript, Bun, React.
+**[Miko](https://github.com/Sarp2/miko)**: a local web app for running Claude Code and Codex in separate git worktrees, with chat, diffs, terminals and PR status. On npm as [`miko-code`](https://www.npmjs.com/package/miko-code). TypeScript, Bun, React.
 
 **[Internal AI Gateway](https://github.com/Sarp2/internal-ai-gateway)**: a Rust proxy for the Anthropic and OpenAI APIs with API keys, rate limits and token budgets. Integration tests run against a real AWS stack with mock providers. Rust, AWS CDK, DynamoDB, SQS.
 
