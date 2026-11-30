@@ -28,3 +28,11 @@ Django, Next.js, Postgres
 ## Open source
 
 [Rozo](https://github.com/RozoAI/rozo-intents-contracts/pull/18): added CI for their Stellar contracts, which had tests but nothing running them.
+
+## Tech stack
+
+- **Languages:** TypeScript, Python, Rust
+- **Frontend:** React, Next.js, Tailwind
+- **Backend:** Django, Bun, Postgres, DynamoDB
+- **Infra:** AWS CDK, ECS, SQS, GitHub Actions
+- **AI:** Claude Agent SDK, Anthropic and OpenAI APIs, LangSmith
